@@ -5,12 +5,13 @@
 ### Syntax
 ### Examples
 ### Defaults
-||Tag||Attributes||Justification||
+|Tag|Attributes|Justification|
+---
 
 ## Script Signatures
 ### Tips
 ### Examples
 ### Simple Deobfuscation
 ### Defaults
-||Name||Regular Expression||Justification||
-
+|Name|Regular Expression|Justification|
+---
