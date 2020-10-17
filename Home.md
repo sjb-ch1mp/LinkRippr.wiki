@@ -1,7 +1,11 @@
 ![LinkRippr](https://github.com/sjb-ch1mp/LinkRippr/blob/master/img/banner.png)
-# Introduction
+## Introduction
 
-# DOM Extractions
+## DOM Extractions
+### Syntax
+### Examples
 
-# Script Signatures
+## Script Signatures
+### Tips
+### Examples
 
