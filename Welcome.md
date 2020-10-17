@@ -6,7 +6,7 @@
 ### Examples
 
 ## Script Signatures
-### Simple Deobfuscation
 ### Tips
 ### Examples
+### Simple Deobfuscation
 
