@@ -1,1 +1,3 @@
-<img id="banner" src="https://github.com/sjb-ch1mp/LinkRippr/blob/master/img/banner.png" style="@media only screen and (max-width: 600px){.banner{src=url('https://homepages.cae.wisc.edu/~ece533/images/arctichare.png')}}">
+
+
+<img id="banner" style="@media only screen and (max-width: 1080px){.banner{src=url('https://homepages.cae.wisc.edu/~ece533/images/arctichare.png')}}">
